@@ -1,0 +1,10 @@
+from tkinter import *
+root =Tk()
+root.geometry("633x400")
+root.title("Listbox")
+b = Listbox(root)
+b.insert(ACTIVE, f"This {1}")
+b.pack()
+a=Button(root, text="Apply")
+a.pack()
+root.mainloop()

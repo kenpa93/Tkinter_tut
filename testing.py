@@ -1,0 +1,11 @@
+from tkinter import *
+root=Tk()
+root.geometry("733x566")
+root.title("Dackpad")
+menubar=Menu(root)
+m1 = Menu(menubar, tearoff=0)
+m1.add_command(label="File")
+m1.add_command(label="Save")
+menubar.add_cascade(label="File", menu=m1)
+root.config(menu=menubar)
+root.mainloop()

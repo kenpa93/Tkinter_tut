@@ -1,0 +1,12 @@
+from tkinter import *
+tell = Tk()
+tell.geometry("655x334")
+f1 =Frame(tell, bg="grey",borderwidth=6)
+f1.pack()
+f2 = Frame(tell, bg="grey", borderwidth=6)
+f2.pack()
+l=Label(f1,text="Hello world")
+l.pack()
+l1=Label(f2,text="Hello wold again!")
+l1.pack()
+tell.mainloop()

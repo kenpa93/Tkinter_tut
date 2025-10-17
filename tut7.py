@@ -1,0 +1,11 @@
+from tkinter import *
+root = Tk()
+root.geometry("733x566")
+root.title("Dark")
+menubar =Menu(root)
+m1=Menu(menubar, tearoff=0)
+m1.add_command(label="New")
+m1.add_command(label="Save")
+root.config(menu=menubar)
+menubar.add_cascade(label="File", menu=m1)
+root.mainloop()

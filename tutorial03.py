@@ -1,0 +1,22 @@
+from tkinter import *
+def hip():
+    x=3
+    print(x)
+ample= Tk()
+ample.geometry("664x333")
+ph=PhotoImage(file="ground.png")
+dip=Label(image=ph)
+dip.pack()
+ample.title("this is a test")
+ct=Button(text="Destroy", command=ample.destroy and hip)
+ct.pack()
+pt=Button(text="Destroy", command=ample.destroy)
+pt.pack()
+zt=Button(text="Destroy", command=ample.destroy)
+zt.pack()
+ample.mainloop()
+himph=Tk()
+himph.geometry("122x100")
+deep =Label(text="Hello world")
+deep.pack()
+himph.mainloop()
